@@ -4,6 +4,6 @@ export const site = {
   email: 'avazedu@gmail.com',
   github: 'https://github.com/mustafaavaz',
   linkedin: 'https://www.linkedin.com/in/mustafaavaz/',
-  updated: '2026-09', // month shown as "Updated Sep 2026" / "Güncellendi: Eyl 2026"
-  description: 'Software engineer from Istanbul building backend and AI systems for crypto and fintech. Currently at Fexobit.',
+  updated: '2026-12', // month shown as "Updated Dec 2026" / "Güncellendi: Ara 2026"
+  description: 'Software engineer from Istanbul building crypto infrastructure and AI systems. Currently at Fexobit.',
 };
