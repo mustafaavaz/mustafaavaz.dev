@@ -6,7 +6,7 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const EMAILS = ['avazedu@gmail.com'];
+const EMAILS = ['avazedu@gmail.com', 'mustafa.avaz@fexobit.com'];
 const GITHUB_USER = 'mustafaavaz';
 const ROOTS = [join(homedir(), 'Desktop')];
 const MAX_DEPTH = 3;

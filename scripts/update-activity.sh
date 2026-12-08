@@ -4,6 +4,8 @@
 set -eu
 cd "$(dirname "$0")/.."
 echo "== $(date '+%Y-%m-%d %H:%M')"
+# pull/commit/push assume main; on a feature branch they would rebase it instead
+[ "$(git branch --show-current)" = main ] || { echo "skip: not on main"; exit 0; }
 git pull -q --rebase --autostash origin main
 node scripts/activity.mjs
 if git diff --quiet -- src/data/activity.json; then echo "no change"; exit 0; fi
